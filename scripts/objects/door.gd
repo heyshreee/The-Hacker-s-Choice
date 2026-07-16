@@ -14,3 +14,15 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	pass
+
+
+func _on_body_entered(body: Node2D) -> void:
+	if body.name == 'Player':
+		player_enter = true
+		press_e.visible = true
+
+
+func _on_body_exited(body: Node2D) -> void:
+	if body.name == "Player":
+		player_enter = false
+		press_e.visible = false
