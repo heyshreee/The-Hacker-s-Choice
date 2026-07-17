@@ -1,7 +1,7 @@
-[gd_scene format=4 uid="uid://scpud5qur2ff"]
+[gd_scene format=3 uid="uid://scpud5qur2ff"]
 
 [ext_resource type="Script" uid="uid://686okhcylxn5" path="res://scripts/objects/laptop.gd" id="1_t45ty"]
-[ext_resource type="TileSet" uid="uid://c7gbj0bkttco5" path="res://assets/tilesets/new_tile_set.tres" id="2_t45ty"]
+[ext_resource type="Texture2D" uid="uid://ce847wkvhot7d" path="res://resources/objects/objects.png" id="3_jsubw"]
 [ext_resource type="LabelSettings" uid="uid://dt017dif4vkqg" path="res://settings/user_interaction_labels.tres" id="3_rgrit"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_oqkyd"]
@@ -10,24 +10,29 @@ radius = 24.0
 [node name="Laptop" type="Area2D" unique_id=1794622557]
 script = ExtResource("1_t45ty")
 
-[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1558134171]
-tile_map_data = PackedByteArray("AAD/////AAAMACgAAAD//wAAAAAMACkAAAAAAP//AAANACgAAAABAP//AAAOACgAAAAAAAAAAAANACkAAAABAAAAAAAOACkAAAAAAAEAAAACACQAAAABAAEAAAACACQAAAAAAAIAAAACACUAAAABAAIAAAACACUAAAACAAAAAAAMAC0AAAACAAEAAAAMAC4AAAA=")
-tile_set = ExtResource("2_t45ty")
-
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=194697832]
-position = Vector2(16, 16)
 shape = SubResource("CircleShape2D_oqkyd")
 
 [node name="PressE" type="Label" parent="." unique_id=1441299256]
+texture_filter = 5
 offset_left = -8.0
 offset_top = -40.0
 offset_right = 47.0
 offset_bottom = -17.0
+accessibility_name = "interaction_label"
 theme_override_colors/font_color = Color(0, 0.8509804, 1, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 14
 text = "[E] Access Laptop "
 label_settings = ExtResource("3_rgrit")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=784838613]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("3_jsubw")
+hframes = 4
+vframes = 2
+frame = 2
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
 [connection signal="body_exited" from="." to="." method="_on_body_exited"]

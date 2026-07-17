@@ -1,60 +1,33 @@
 extends CharacterBody2D
 
-@export var walk_speed = 200.0
-@export var sprint_speed = 350.0
+@export var walk_speed = 100.0
+@export var sprint_speed = 250.0
 
 @onready var last_direction = "down"
-
 # Cache the node so Godot doesn't have to search for it every frame
-@onready var animated_sprite = $AnimatedSprite2D
+@onready var animated_sprite = $AnimatedSprite2D2
 
 func _ready():
 	animated_sprite.play("idle_" + last_direction)
 
 func _physics_process(delta):
-	var direction = Vector2.ZERO
+	# get_vector handles opposite-key cancellation and diagonal input for you
+	var direction = Input.get_vector("move_left", "move_right", "move_up", "move_down")
+	var is_sprinting = Input.is_action_pressed("sprint")
 
-	if Input.is_action_pressed("move_right"):
-		direction = Vector2.RIGHT
-
-	if Input.is_action_pressed("move_left"):
-		direction = Vector2.LEFT
-
-	if Input.is_action_pressed("move_down"):
-		direction = Vector2.DOWN
-
-	if Input.is_action_pressed("move_up"):
-		direction = Vector2.UP
-		
-	# --- FLIP LOGIC ADDED HERE ---
-	if direction.x > 0:
-		animated_sprite.flip_h = false # Facing right
-	elif direction.x < 0:
-		animated_sprite.flip_h = true  # Facing left
-	# -----------------------------
-		
-	if direction == Vector2.ZERO:
-		animated_sprite.play("idle_" + last_direction)
-	else:
+	if direction != Vector2.ZERO:
+		# Flip based on horizontal movement
+		# Pick a facing direction for the animation (4-way, biased to dominant axis)
 		if abs(direction.x) > abs(direction.y):
-			if direction.x > 0:
-				last_direction = "right"
-			else:
-				last_direction = "left"
-				animated_sprite.flip_h = false
+			last_direction = "right" if direction.x > 0 else "left"
 		else:
-			if direction.y > 0:
-				last_direction = "down"
-			else:
-				last_direction = "up"
-		
-		animated_sprite.play("walk_"+last_direction)
-		
-	direction = direction.normalized()
+			last_direction = "down" if direction.y > 0 else "up"
 
-	var speed = walk_speed
-	if Input.is_action_pressed("sprint"):
-		speed = sprint_speed
+		var prefix = "run_" if is_sprinting else "walk_"
+		animated_sprite.play(prefix + last_direction)
+	else:
+		animated_sprite.play("idle_" + last_direction)
 
+	var speed = sprint_speed if is_sprinting else walk_speed
 	velocity = direction * speed
 	move_and_slide()
