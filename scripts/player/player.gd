@@ -10,7 +10,7 @@ extends CharacterBody2D
 func _ready():
 	animated_sprite.play("idle_" + last_direction)
 
-func _physics_process(delta):
+func _physics_process(_delta):
 	# get_vector handles opposite-key cancellation and diagonal input for you
 	var direction = Input.get_vector("move_left", "move_right", "move_up", "move_down")
 	var is_sprinting = Input.is_action_pressed("sprint")

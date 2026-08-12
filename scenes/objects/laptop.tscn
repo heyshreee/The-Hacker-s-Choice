@@ -1,13 +1,15 @@
 [gd_scene format=3 uid="uid://scpud5qur2ff"]
 
 [ext_resource type="Script" uid="uid://686okhcylxn5" path="res://scripts/objects/laptop.gd" id="1_t45ty"]
-[ext_resource type="Texture2D" uid="uid://ce847wkvhot7d" path="res://resources/objects/objects.png" id="3_jsubw"]
+[ext_resource type="Texture2D" uid="uid://ce847wkvhot7d" path="res://assets/objects/objects.png" id="3_jsubw"]
 [ext_resource type="LabelSettings" uid="uid://dt017dif4vkqg" path="res://settings/user_interaction_labels.tres" id="3_rgrit"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_oqkyd"]
 radius = 24.0
 
 [node name="Laptop" type="Area2D" unique_id=1794622557]
+collision_layer = 4
+collision_mask = 2
 script = ExtResource("1_t45ty")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=194697832]
