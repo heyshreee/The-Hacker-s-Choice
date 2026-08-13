@@ -1,0 +1,41 @@
+{
+	"id": "wake_up",
+	"title": "Wake Up",
+	"lines": [
+		{
+			"character": "AIDEN",
+			"text": "Another day...",
+			"background": "res://assets/source/bg/night_pink.webp"
+		},
+		{
+			"character": "AIDEN",
+			"text": "6:47 AM.",
+			"background": "res://assets/source/bg/night_sandle.png"
+		},
+		{
+			"character": "AIDEN",
+			"text": "I should get ready for class.",
+			"background": "res://assets/source/bg/night_sandle.png"
+		},
+		{
+			"character": "UNKNOWN",
+			"text": "Are you awake?",
+			"background": "res://assets/source/bg/night_purple.png"
+		},
+		{
+			"character": "UNKNOWN",
+			"text": "Don't connect to the university network today.",
+			"background": "res://assets/source/bg/night_purple.png"
+		},
+		{
+			"character": "UNKNOWN",
+			"text": "They're watching the network.",
+			"background": "res://assets/source/bg/night_purple.png"
+		},
+		{
+			"character": "AIDEN",
+			"text": "...What?",
+			"background": "res://assets/source/bg/night_purple.png"
+		}
+	]
+}

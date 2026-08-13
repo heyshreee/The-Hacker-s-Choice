@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://d1w5ccem33kle"]
 
 [ext_resource type="Script" uid="uid://du0508sp3jorw" path="res://scripts/player/player.gd" id="1_dovo2"]
-[ext_resource type="SpriteFrames" uid="uid://c1foju71s3ae0" path="res://resources/standard/new_sprite_frames.tres" id="2_dovo2"]
 [ext_resource type="SpriteFrames" uid="uid://bw0481aq2r38w" path="res://assets/tilesets/player.tres" id="3_gmlin"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_dovo2"]
@@ -15,7 +14,7 @@ script = ExtResource("1_dovo2")
 walk_speed = 150.0
 sprint_speed = 300.0
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=132459905]
+[node name="body" type="CollisionShape2D" parent="." unique_id=132459905]
 position = Vector2(-1.4210855e-14, 13.333332)
 scale = Vector2(0.15, 0.15)
 shape = SubResource("CapsuleShape2D_dovo2")
@@ -24,16 +23,11 @@ shape = SubResource("CapsuleShape2D_dovo2")
 zoom = Vector2(1.5, 1.5)
 position_smoothing_enabled = true
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1754552717]
-visible = false
-sprite_frames = ExtResource("2_dovo2")
-animation = &"idle_down"
-
 [node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="." unique_id=1623805074]
 sprite_frames = ExtResource("3_gmlin")
 animation = &"watering_right"
 frame_progress = 0.47000533
 
-[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=826283111]
+[node name="head" type="CollisionShape2D" parent="." unique_id=826283111]
 position = Vector2(-1, -9)
 shape = SubResource("RectangleShape2D_1vivr")

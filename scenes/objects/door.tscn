@@ -4,41 +4,45 @@
 [ext_resource type="TileSet" uid="uid://0f3cah8pqhc0" path="res://assets/tilesets/apartment.tres" id="3_aji8h"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_oqkyd"]
-size = Vector2(16, 24)
+size = Vector2(40, 61)
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_oiybj"]
-radius = 21.213203
+radius = 57.31492
 
 [node name="Door" type="Node2D" unique_id=1955976663]
 script = ExtResource("1_uw3m6")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=701930609]
+position = Vector2(20, 10)
 collision_mask = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=2057848077]
-position = Vector2(8, 4)
 shape = SubResource("RectangleShape2D_oqkyd")
 
 [node name="InteractionArea" type="Area2D" parent="." unique_id=766068921]
+position = Vector2(23, 8)
 collision_layer = 4
 collision_mask = 2
 
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="InteractionArea" unique_id=979006895]
-position = Vector2(8, 4)
 shape = SubResource("CircleShape2D_oiybj")
 
 [node name="locked" type="TileMapLayer" parent="." unique_id=2066603913]
+scale = Vector2(2.5, 2.5)
 tile_map_data = PackedByteArray(0, 0, 0, 0, 255, 255, 1, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 5, 0, 0, 0)
 tile_set = ExtResource("3_aji8h")
 
 [node name="unlocked" type="TileMapLayer" parent="." unique_id=940033657]
 visible = false
+scale = Vector2(2.5, 2.5)
 tile_map_data = PackedByteArray(0, 0, 0, 0, 255, 255, 1, 0, 1, 0, 4, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 5, 0, 0, 0)
 tile_set = ExtResource("3_aji8h")
 
 [node name="PressE" type="Label" parent="." unique_id=1002270342]
-offset_right = 40.0
-offset_bottom = 23.0
+offset_left = 53.0
+offset_top = -6.0
+offset_right = 108.0
+offset_bottom = 17.0
 text = "press E"
 
 [connection signal="body_entered" from="InteractionArea" to="." method="_on_interaction_area_body_entered"]

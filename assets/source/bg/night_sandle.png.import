@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://btcabaokk1fuj"
-path="res://.godot/imported/Free-City-Backgrounds-Pixel-Art8.png-901a6ba18cdcc181edea8145cae375dc.ctex"
+uid="uid://cv20dbeua8whc"
+path="res://.godot/imported/night_sandle.png-c3ae0dad06fd92b9ab2605cf28336bb7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/source/bg/Free-City-Backgrounds-Pixel-Art8.png"
-dest_files=["res://.godot/imported/Free-City-Backgrounds-Pixel-Art8.png-901a6ba18cdcc181edea8145cae375dc.ctex"]
+source_file="res://assets/source/bg/night_sandle.png"
+dest_files=["res://.godot/imported/night_sandle.png-c3ae0dad06fd92b9ab2605cf28336bb7.ctex"]
 
 [params]
 

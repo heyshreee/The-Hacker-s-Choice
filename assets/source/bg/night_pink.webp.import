@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cv20dbeua8whc"
-path="res://.godot/imported/Free-City-Backgrounds-Pixel-Art3-1536x1024.png-44c16832857bf0494397de7a9650fe65.ctex"
+uid="uid://b62ow3j746fvo"
+path="res://.godot/imported/night_pink.webp-591c94224bbad6bdecbe878fac9ebb4e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/source/bg/Free-City-Backgrounds-Pixel-Art3-1536x1024.png"
-dest_files=["res://.godot/imported/Free-City-Backgrounds-Pixel-Art3-1536x1024.png-44c16832857bf0494397de7a9650fe65.ctex"]
+source_file="res://assets/source/bg/night_pink.webp"
+dest_files=["res://.godot/imported/night_pink.webp-591c94224bbad6bdecbe878fac9ebb4e.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://7mvq3tk5bmrk"
-path="res://.godot/imported/OIP.webp-cb23c4b55608dfd1768e4e901c7166a5.ctex"
+uid="uid://6scksqcockbl"
+path="res://.godot/imported/night_blue.png-4091a5d0c08d8cf46bc3edc67e56db0b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/source/bg/OIP.webp"
-dest_files=["res://.godot/imported/OIP.webp-cb23c4b55608dfd1768e4e901c7166a5.ctex"]
+source_file="res://assets/source/bg/night_blue.png"
+dest_files=["res://.godot/imported/night_blue.png-4091a5d0c08d8cf46bc3edc67e56db0b.ctex"]
 
 [params]
 

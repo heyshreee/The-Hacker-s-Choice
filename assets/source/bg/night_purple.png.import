@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://6scksqcockbl"
-path="res://.godot/imported/Free-City-Backgrounds-Pixel-Art2.png-30077fb2fa1c64d335e0fc8249727cb9.ctex"
+uid="uid://btcabaokk1fuj"
+path="res://.godot/imported/night_purple.png-c699f3ed32c60c19767f0c7452932b87.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/source/bg/Free-City-Backgrounds-Pixel-Art2.png"
-dest_files=["res://.godot/imported/Free-City-Backgrounds-Pixel-Art2.png-30077fb2fa1c64d335e0fc8249727cb9.ctex"]
+source_file="res://assets/source/bg/night_purple.png"
+dest_files=["res://.godot/imported/night_purple.png-c699f3ed32c60c19767f0c7452932b87.ctex"]
 
 [params]
 
